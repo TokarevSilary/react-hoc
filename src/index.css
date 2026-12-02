@@ -1,0 +1,22 @@
+.wrapper-button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 0;
+  height: 50px;
+}
+
+.indicator {
+  height: 100%;
+  border-radius: 10px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+}
+
+.themed-button{
+  height: 100%;
+  border-radius: 10px;
+}
